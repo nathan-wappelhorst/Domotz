@@ -45,14 +45,14 @@ network:
     $ETH2:
       dhcp4: false
       addresses:
-        - 192.168.137.20/24
+        - 192.168.51.254/24
 EOF
 
 else
     ETH1="${adapters[0]}"
 
     echo "Only one adapter detected."
-    echo "Setting $ETH1 to Static: 192.168.137.20/24"
+    echo "Setting $ETH1 to Static: 192.168.51.254/24"
 
     cat > "$NETPLAN_FILE" <<EOF
 network:
